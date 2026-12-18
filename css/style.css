@@ -1,0 +1,100 @@
+/*Fontes utilizadas no projeto*/
+@font-face {
+    font-family: "unbounded";
+    src: url("../fonts/Unbounded-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "poppins";
+    src: url("../fonts/Poppins-Light.ttf")format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:#0E1014;
+    color:#fff;
+}
+header img{
+    display: block;
+    margin:75px 0 0 360px;
+}
+/*Modelo Desktop*/
+h1 span{
+    color:#9747FF;
+    font-family: "unbounded";
+}
+h1{
+    font-family: "unbounded";
+    font-weight: bold; 
+    font-size: 64px;
+    text-align: center;
+    margin-top: 122px;
+}
+p{
+    font-family: "poppins";
+    font-weight: bold; 
+    font-size: 24px;
+    text-align: center;
+    margin: 40px auto 0 auto;
+    width: 792px;
+}
+a{
+    font-family: "poppins";
+    color:#fff;
+    text-decoration: none;
+    font-size: 24px;
+    background-color:#9747FF;
+    width: 340px;
+    height: 60px;
+    display:block;
+    text-align:center;
+    line-height:60px;
+    border-radius: 36px;
+    margin:40px auto;
+}
+a:hover{
+    background-color:#8233E8;
+}
+section img{
+    display:block;
+    margin: 0 auto;
+}
+/*Modelo tablet*/
+@media (max-width: 768px){
+   header img{
+    margin:65px 60px
+   }
+   h1{
+    margin-top: 72px;
+   }
+   p{
+    width: 648px;
+   }
+}
+/*modelo celular*/
+@media (max-width: 375px){
+    header img{
+        margin:32px 0 0 16px;
+    }
+    h1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 20px;
+        width: 340px;
+    }
+    a{
+        font-size: 20px;
+    }
+    section img{
+        width: 340px;
+        height: 230px;
+    }
+}
